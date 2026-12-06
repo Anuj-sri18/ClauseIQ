@@ -1,6 +1,6 @@
 import { useState } from 'react';
 
-const API = 'http://localhost:5002/api';
+const API = 'https://clauseiq-3yay.onrender.com';
 
 const SAMPLE_QUESTIONS = [
   'Summarize the main rules or terms in this document.',

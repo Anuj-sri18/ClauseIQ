@@ -3,7 +3,7 @@ import './App.css';
 import { HomePage, AuthPage, ArchitecturePage } from './LandingPages.jsx';
 import CopilotPage from './CopilotPage.jsx';
 
-const API = 'http://localhost:5002/api';
+const API = 'https://clauseiq-3yay.onrender.com';
 
 export default function App() {
   const [page, setPage] = useState('home');
